@@ -29,7 +29,6 @@ Music licensing information is based on the Creative Commons licenses and source
 
 ## Track index by broadcast block
 
-### RCK-001
 
 RCK-001
 1. "A Foolish Game" by Alex, featuring Snowflake, Admiral Bob, SackJo22, Martijn de Boer | CC BY 3.0 | https://ccmixter.org/files/AlexBeroza/46258 | https://creativecommons.org/licenses/by/3.0/

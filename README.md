@@ -1,29 +1,35 @@
-# REPEAT-FM
-RE:PEAT FM by Hamspot – Music credits and streamer information for ETS2 and ATS.
+# RE:PEAT FM by Hamspot
 
-For streamers and content creators:
+Independent Czech offline radio for Euro Truck Simulator 2 and American Truck Simulator.
 
-Music: RE:PEAT FM by Hamspot
+*Independent radio for independent people from an alternative dimension.*
 
-Music licensed under Creative Commons.
+## For streamers and content creators
 
-Full artist credits and licenses:
+Music featured on RE:PEAT FM is published under Creative Commons Attribution licenses (CC BY 2.5 and CC BY 3.0), which permit commercial use, including monetized streams and videos, subject to their license conditions.
 
-https://github.com/RepeatHamspot/REPEAT-FM/
+For convenient attribution, copy the following text into your stream or video description:
 
+> Music: RE:PEAT FM by Hamspot  
+> Music licensed under CC BY 2.5 and CC BY 3.0.  
+> Full artist credits and licenses:  
+> https://github.com/RepeatHamspot/REPEAT-FM/
 
-RE:PEAT FM by Hamspot
-MUSIC CREDITS AND LICENSES
+Automated copyright claims cannot be ruled out.
 
-Music has been volume-normalized, re-encoded and combined with spoken content.
-Music licenses apply individually to the recordings as indicated below.
-Additional source credits reflect information supplied by the original uploaders.
-License information is based on ccMixter metadata retrieved on 2 December 2026.
-Third-party source rights have not been independently verified in every case.
-The listed licenses do not constitute a guarantee against automated copyright claims.
-No endorsement by the credited artists is implied.
+---
 
-TRACK INDEX BY BROADCAST BLOCK
+## Music credits and licenses
+
+Music has been volume-normalized, re-encoded and combined with spoken content. Music licenses apply individually to the recordings as indicated below.
+
+Additional source credits reflect information supplied by the original uploaders. License information is based on ccMixter metadata retrieved on 2 December 2026.
+
+Third-party source rights have not been independently verified in every case. The listed licenses do not constitute a guarantee against automated copyright claims. No endorsement by the credited artists is implied.
+
+## Track index by broadcast block
+
+### RCK-001
 
 RCK-001
 1. "A Foolish Game" by Alex, featuring Snowflake, Admiral Bob, SackJo22, Martijn de Boer | CC BY 3.0 | https://ccmixter.org/files/AlexBeroza/46258 | https://creativecommons.org/licenses/by/3.0/

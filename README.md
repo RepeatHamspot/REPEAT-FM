@@ -2,9 +2,13 @@
 RE:PEAT FM by Hamspot – Music credits and streamer information for ETS2 and ATS.
 
 For streamers and content creators:
+
 Music: RE:PEAT FM by Hamspot
+
 Music licensed under Creative Commons.
+
 Full artist credits and licenses:
+
 https://github.com/RepeatHamspot/REPEAT-FM/
 
 

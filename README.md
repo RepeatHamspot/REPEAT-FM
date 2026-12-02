@@ -25,7 +25,7 @@ Music has been volume-normalized, re-encoded and combined with spoken content. M
 
 Additional source credits reflect information supplied by the original uploaders. License information is based on ccMixter metadata retrieved on 2 December 2026.
 
-Third-party source rights have not been independently verified in every case. The listed licenses do not constitute a guarantee against automated copyright claims. No endorsement by the credited artists is implied.
+Music licensing information is based on the Creative Commons licenses and source credits published by the original uploaders on ccMixter. While these licenses permit commercial use, automated copyright claims may still occur.
 
 ## Track index by broadcast block
 
